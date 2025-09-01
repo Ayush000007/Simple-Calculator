@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator using JS</title>
+
+    <script>
+        function btnpress(x) {
+            document.getElementById("t1").value +=x;
+        }
+        function cleardata() {
+            document.getElementById("t1").value = "";
+        }
+        function result() {
+            var a = document.getElementById("t1").value;
+            var b = eval(a);
+            document.getElementById("t1").value = b;
+        }
+        function backpress() {
+            var a = document.getElementById("t1").value;
+            var b = a.length;
+            var c = a.substr(0, b - 1);
+            document.getElementById("t1").value = c;
+        }
+    </script>
+
+</head>
+
+<body>
+    <center>
+        <table style="background-color:black; border-radius: 4%; text-decoration: none; height: 600px; width: 325px; ">
+
+            <tbody>
+                <tr>
+                    <td colspan="8"> <input id="t1" readonly=""
+                            style="text-decoration: none; height: 50px; background-color: red; text-align: right; border: none; color: white; width: 300px; background: transparent; animation-delay: 0ms; transition-delay: 0ms; font-size: 50px;">
+                    </td>
+                </tr>
+                <tr>
+                    <td> <button onclick="cleardata()"
+                            style="border-radius: 50%; background-color: red; width: 60px; height: 60px;  border: none; font-size: 50px; margin-left: 10px;">C</button>
+                    </td>
+                    <td> <button onclick="backpress()"
+                            style="border-radius: 50%; background-color: red;  width: 60px; height: 60px;  border: none; font-size: 50px;">←</button>
+                    </td>
+                    <td> <button onclick="btnpress('%')"
+                            style="border-radius: 50%; background-color: red;  width: 60px; height: 60px;  border: none; font-size: 50px;">%</button>
+                    </td>
+                    <td> <button onclick=" btnpress('/')"
+                            style="border-radius: 50%; background-color: red;  width: 60px; height: 60px;  border: none; font-size: 50px;">/</button>
+                    </td>
+                </tr>
+                <tr>
+                    <td> <button onclick=" btnpress('7')"
+                            style="border-radius: 50%; background-color: white;  width: 60px; height: 60px;  border: none; font-size: 50px; margin-left: 10px;">7</button>
+                    </td>
+                    <td> <button onclick="btnpress('8')"
+                            style="border-radius: 50%;  background-color: white;  width: 60px; height: 60px;  border: none; font-size: 50px;">8</button>
+                    </td>
+                    <td> <button onclick="btnpress('9')"
+                            style="border-radius: 50%;  background-color: white;  width: 60px; height: 60px;  border: none; font-size: 50px;">9</button>
+                    </td>
+                    <td> <button onclick="btnpress('*')"
+                            style="border-radius: 50%;  background-color: red;  width: 60px; height: 60px;  border: none; font-size: 50px;">×</button>
+                    </td>
+                </tr>
+                <tr>
+                    <td> <button onclick="btnpress('4')"
+                            style="border-radius: 50%;  background-color: white;  width: 60px; height: 60px;  border: none; font-size: 50px; margin-left: 10px;">4</button>
+                    </td>
+                    <td> <button onclick="btnpress('5')"
+                            style="border-radius: 50%;  background-color:white;  width: 60px; height: 60px;  border: none; font-size: 50px;">5</button>
+                    </td>
+                    <td> <button onclick="btnpress('6')"
+                            style="border-radius: 50%;  background-color:white;  width: 60px; height: 60px;  border: none; font-size: 50px;">6</button>
+                    </td>
+                    <td> <button onclick="btnpress('-')"
+                            style="border-radius: 50%;  background-color: red;  width: 60px; height: 60px;  border: none; font-size: 50px;">-</button>
+                    </td>
+                </tr>
+                <tr>
+                    <td> <button onclick="btnpress('1')"
+                            style="border-radius: 50%;  background-color:white;  width: 60px; height: 60px;  border: none; font-size: 50px; margin-left: 10px;">1</button>
+                    </td>
+                    <td> <button onclick="btnpress('2')"
+                            style="border-radius: 50%;  background-color:white;  width: 60px; height: 60px;  border: none; font-size: 50px;">2</button>
+                    </td>
+                    <td> <button onclick="btnpress('3')"
+                            style="border-radius: 50%;  background-color:white;  width: 60px; height: 60px;  border: none; font-size: 50px;">3</button>
+                    </td>
+                    <td> <button onclick="btnpress('+')"
+                            style="border-radius: 50%;  background-color: red;  width: 60px; height: 60px;  border: none; font-size: 50px;">+</button>
+                    </td>
+                </tr>
+                <tr>
+                    <td> <button onclick="btnpress('0')"
+                            style="border-radius: 50%;  background-color:white;  width: 60px; height: 60px;  border: none; font-size: 50px; margin-left: 10px;">0</button>
+                    </td>
+                    <td> <button onclick="btnpress('.')"
+                            style="border-radius: 50%;  background-color:white;  width: 60px; height: 60px;  border: none; font-size: 50px;">.</button>
+                    </td>
+                    <td> <button onclick="btnpress('00')"
+                            style="border-radius: 50%;  background-color:white;  width: 60px; height: 60px;  border: none; font-size: 45px;">00</button>
+                    </td>
+                    <td> <button onclick="result()"
+                            style="border-radius: 50%; background-color: red;  width: 60px; height: 60px;  border: none; font-size: 50px;">=</button>
+                    </td>
+                </tr>
+
+            </tbody>
+        </table>
+    </center>
+
+</body>
+
+</html>
